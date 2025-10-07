@@ -1,0 +1,10 @@
+counter=0
+while True:
+  answer = int(input("Enter a number:"))
+  print("Adding it up!")
+  counter+=answer
+  print("Total count is:",counter)
+  add=input("Do you wanna add other one?:")
+  if add=="no":
+    break
+print("Have an nice day!")

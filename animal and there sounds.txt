@@ -1,0 +1,29 @@
+print("What animal so you want to hear the sound of?")
+exit=""
+while exit!="yes":
+  animal=input("Enter the name of the animal:")
+  if animal=="cow" or animal=="Cow":
+    print("Moo")
+  elif animal=="pig" or animal=="Pig":
+   print("Oinl")
+  elif animal=="duck" or animal=="Duck":
+   print("Quack")
+  elif animal == "cat":
+   print("Meow")
+  elif animal == "sheep":
+    print("Baa")
+  elif animal == "horse":
+    print("Neigh")
+  elif animal == "lion":
+    print("Roar")
+  elif animal == "snake":
+    print("Hiss")
+  elif animal == "frog":
+    print("Ribbit")
+  elif animal == "chicken":
+    print("Cluck")
+  elif animal=="dog" or animal=="Dog":
+    print("Woof")
+  else:
+    print("I don't know that animal's sound.")
+  exit=input("Do you want to exit?:")

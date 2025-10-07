@@ -1,0 +1,38 @@
+# Fixed values
+seconds_in_minute = 60
+minutes_in_hour = 60
+hours_in_day = 24
+
+# Ask for a year
+year = int(input("Enter a year (e.g., 2023): "))
+
+# Check leap year (without function)
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    feb_days = 29
+else:
+    feb_days = 28
+
+# Days in each month
+months = {
+    "January": 31,
+    "February": feb_days,
+    "March": 31,
+    "April": 30,
+    "May": 31,
+    "June": 30,
+    "July": 31,
+    "August": 31,
+    "September": 30,
+    "October": 31,
+    "November": 30,
+    "December": 31
+}
+
+# Total days in the year
+total_days = sum(months.values())
+
+# Total seconds
+total_seconds = seconds_in_minute * minutes_in_hour * hours_in_day * total_days
+
+print("Year", year, "has", total_days, "days.")
+print("Total seconds in year", year, "=", total_seconds)

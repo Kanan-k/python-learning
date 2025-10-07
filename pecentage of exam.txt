@@ -1,0 +1,28 @@
+
+print("Exam Grade Calculator")
+exam = input("Enter your exam Name: ")
+max_score = input("Enter the maximum score: ")
+score = input("Enter your score: ")
+pct = (int(score) / int(max_score) * 100)
+
+if pct >= 90:
+    grade = "A+"
+    print("Your grade for", exam, "is", grade, "with a percentage of", pct, "That's great! Keep it up!")
+elif pct >= 80:
+    grade = "A-"
+    print("Your grade for", exam, "is", grade, "with a percentage of", pct, "Excellent work 👏 You're doing great!")
+elif pct >= 70:
+    grade = "B"
+    print("Your grade for", exam, "is", grade, "with a percentage of", pct, "Well done 👍 Solid performance!")
+elif pct >= 60:
+    grade = "C"
+    print("Your grade for", exam, "is", grade, "with a percentage of", pct, "Good effort 💪 Keep improving!")
+elif pct >= 50:
+    grade = "D"
+    print("Your grade for", exam, "is", grade, "with a percentage of", pct, "Nice try 🙂 You're getting there!")
+elif pct >= 40:
+    grade = "E"
+    print("Your grade for", exam, "is", grade, "with a percentage of", pct, "You passed ✅ Don't give up, keep pushing!")
+else:
+    grade = "U"
+    print("Your grade for", exam, "is", grade, "with a percentage of", pct, "Keep working hard 💡 Every mistake is a step to success!")

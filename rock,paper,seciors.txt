@@ -1,0 +1,32 @@
+from getpass import getpass as input
+
+print("2 player ✊🖐️✌️")
+print("Give the input as r (rock), p (paper), or s (scissors)")
+count=0
+count2=0
+while True:
+ player1 = input("Player 1: ")
+ player2 = input("Player 2: ")
+ if player1 == player2:
+    print("It's a tie!")
+ elif player1 == "r" and player2 == "s":
+    print("Player 1 wins! (Rock breaks Scissors)")
+    count=count+1
+ elif player1 == "s" and player2 == "p":
+    print("Player 1 wins! (Scissors cut Paper)")
+    count=count+1
+ elif player1 == "p" and player2 == "r":
+    print("Player 1 wins! (Paper covers Rock)")
+    count=count+1
+ else:
+    print("Player 2 wins!")
+    count2=count2+1
+ if count==3:
+      print("Player 1 wins the game!,wiht the score of",count)
+      break
+ elif count2==3:
+     print("PLayer 2 wins the game!,with thae score of ",count2)
+     break
+ else:
+     print("No player wins the game,Try again")
+     continue

@@ -1,0 +1,9 @@
+print("Tip Calculator")
+spent=float(input("How much did you spend?"))
+tip=float(input("What percentage do you want to tip?"))
+tip=spent*(tip/100)
+total=spent+tip
+nop=int(input("How many people are ther in your group?"))
+owe=total/nop
+owe=round(owe,2)
+print("You each owe",owe)

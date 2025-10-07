@@ -1,0 +1,38 @@
+print("Math Game!\n")
+
+num = int(input("Name your multiples: "))
+
+count = 0
+print()
+
+feedback = [
+    "Great work!",
+    "Awesome!",
+    "Fantastic!",
+    "Nice job!",
+    "You nailed it!",
+    "Excellent!",
+    "Superb!",
+    "Brilliant!",
+    "Way to go!",
+    "Perfect!"
+]
+
+for i in range(1, 11):
+    correct = i * num
+
+    while True:
+        answer = int(input(f"{num} X {i} = "))
+      
+        if answer == correct:
+            print(feedback[i-1])
+            count += 1
+            print()
+            break  # move to next question
+        else:
+            print("Nope, try again!\n")
+            count-=1
+print("---\n")
+print(f"You got {count} right on the first try out of 10.")
+if count==10:
+    print("You are a math wizh!🥳🥳")

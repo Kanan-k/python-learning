@@ -1,0 +1,8 @@
+print("Fill in the blanks with correct lyrics!")
+print("Lets see if you know the song or not!")
+while True:
+  blank = input("We aint never getting ----\nwhts the answer:")
+  if blank == "older":
+    print("You got this")
+    break
+  print("Nope try agian")

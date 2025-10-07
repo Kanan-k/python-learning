@@ -1,0 +1,29 @@
+print("Fake anime fan finder")
+print("---------------------")
+favan=input("What's your fav anime?")
+if favan=="lis":
+  print("ooh,really!")
+  char=input("Name main char from it then:")
+  if char=="Max":
+    print("damm,the main hero anyone is aware of it")
+    print("What is her ability?")
+    abi=input()
+    if abi=="Rewind":
+      print("yeah,that's right ypu are true fan")
+    else:
+      print("Nah,it's 'Rewind' not a true fan")
+  else:
+    print("nah! it's Max not a true fan")
+elif favan=="one piece":
+  print("who's your fav char?")
+  char=input()
+  if char==naruto:
+    print("yeah,wts his ability?")
+    abli=input()
+    if abli==power:
+      print("yah,thts correct")
+    else:
+      print("your wrong not true fan")
+else:
+  print("uh, im sorry i have no info abt that anime")
+  
